@@ -12,4 +12,4 @@
 - [x] Publicar la web y comprobar que la dirección responde
 - [x] Añadir la foto del equipo a ancho completo entre las secciones
 - [x] Revisión profunda de seguridad (sin hallazgos, avisado)
-- [ ] Conectar stadbiancasab.se (DNS en Loopia; la usuaria debe añadir los registros que muestre Lovable)
+- [ ] Conectar stadbiancasab.se (registros A/TXT entregados a la usuaria para Loopia; falta que los añada y pulse Check status)
