@@ -7,6 +7,7 @@ import fotoHem from "@/assets/foto-hem.jpg";
 import fotoFlytt from "@/assets/foto-flytt.jpg";
 import fotoFonster from "@/assets/foto-fonster.jpg";
 import fotoTradgard from "@/assets/foto-tradgard.jpg";
+import { campaign, pricingYears } from "@/lib/pricing";
 
 const PHONE = "072-281 06 25";
 const PHONE_HREF = "tel:+46722810625";
@@ -59,6 +60,21 @@ function Logo() {
   );
 }
 
+function CampaignStar() {
+  return (
+    <div className="relative grid h-56 w-56 shrink-0 place-items-center" aria-label={`Kampanj: ${campaign.hourlyPrice} kr/timme inkl. storstädning`}>
+      <svg viewBox="0 0 240 240" className="absolute inset-0 h-full w-full text-brand" aria-hidden="true">
+        <path d="M120 10 Q125 10 128 20 L151 77 L214 83 Q231 85 218 98 L171 139 L184 204 Q187 220 172 212 L120 179 L65 212 Q50 221 54 204 L68 140 L20 98 Q7 85 24 83 L88 77 L111 20 Q114 10 120 10 Z" fill="var(--card)" stroke="currentColor" strokeWidth="6" strokeLinejoin="round" />
+      </svg>
+      <div className="relative mt-4 text-center text-ink">
+        <p className="font-display text-xl font-semibold">Kampanj</p>
+        <p className="mt-2 text-2xl font-extrabold text-brand">{campaign.hourlyPrice} kr<span className="block text-xs font-semibold text-ink">/timme</span></p>
+        {campaign.includesDeepCleaning && <p className="mt-1 text-xs font-semibold">inkl. storstädning</p>}
+      </div>
+    </div>
+  );
+}
+
 function PriceCard({ title, sub, rows, highlight }: { title: string; sub: string; rows: string[][]; highlight?: boolean }) {
   return (
     <div className={`rounded-3xl p-8 ${highlight ? "bg-brand text-primary-foreground shadow-soft" : "bg-card shadow-soft"}`}>
@@ -103,6 +119,7 @@ function Index() {
       {/* Hero */}
       <section className="mx-auto grid max-w-7xl items-center gap-12 px-6 py-16 lg:grid-cols-2 lg:py-24">
         <div>
+          <div className="-mt-8 mb-4 flex justify-center sm:justify-start"><CampaignStar /></div>
           <p className="text-xs font-semibold uppercase tracking-[0.3em] text-brand">Om oss</p>
           <h1 className="mt-4 text-4xl font-semibold leading-[1.05] text-ink md:text-6xl">
             Din specialist på prisvärd städservice i Stockholm
@@ -204,7 +221,7 @@ function Index() {
       {/* Prices */}
       <section id="priser" className="bg-muted py-24">
         <div className="mx-auto max-w-7xl px-6">
-          <p className="text-xs font-semibold uppercase tracking-[0.3em] text-brand">Priser 2026</p>
+          <p className="text-xs font-semibold uppercase tracking-[0.3em] text-brand">Priser {pricingYears.join(" & ")}</p>
           <h2 className="mt-4 text-4xl font-semibold text-ink md:text-5xl">Vad kostar städning per timme?</h2>
           <div className="mt-12 grid gap-6 lg:grid-cols-3">
             <PriceCard title="Pris per timme" sub="Exkl. RUT-avdrag" rows={priceFreq} />

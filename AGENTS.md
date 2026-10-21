@@ -8,3 +8,5 @@
 > Commits you push to the connected branch sync back to Lovable and show up in
 > the editor, so keep the branch in a working state.
 <!-- LOVABLE:END -->
+
+- Keep pricing validity and campaign terms in `src/lib/pricing.ts`, shared by the page and focused business-rule tests, so displayed terms and verified values stay aligned.
