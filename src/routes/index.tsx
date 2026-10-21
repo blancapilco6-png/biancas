@@ -62,22 +62,24 @@ function Logo() {
 
 function CampaignStar() {
   return (
-    <div className="relative h-64 w-64 shrink-0 sm:h-72 sm:w-72" aria-label={`Kampanj: ${campaign.hourlyPrice} kr/timme inkl. storstädning`}>
-      <svg viewBox="0 0 250 250" className="absolute inset-0 h-full w-full text-brand drop-shadow-[0_10px_18px_rgba(0,0,0,0.12)]" aria-hidden="true">
+    <div className="relative h-64 w-64 shrink-0" aria-label={`Kampanj: ${campaign.hourlyPrice} kr/timme inkl. storstädning`}>
+      <svg viewBox="0 0 280 280" className="absolute inset-0 h-full w-full text-brand" aria-hidden="true">
         <path
-          d="M125 10 L166 68 L234 90 L192 147 L193 218 L125 195 L57 218 L58 147 L16 90 L84 68 Z"
+          d="M140 12 L167 39 L204 29 L214 66 L251 76 L241 113 L268 140 L241 167 L251 204 L214 214 L204 251 L167 241 L140 268 L113 241 L76 251 L66 214 L29 204 L39 167 L12 140 L39 113 L29 76 L66 66 L76 29 L113 39 Z"
           fill="var(--card)"
           stroke="currentColor"
-          strokeWidth="5"
+          strokeWidth="2"
           strokeLinejoin="round"
         />
+        <circle cx="140" cy="140" r="96" fill="none" stroke="currentColor" strokeOpacity="0.22" strokeWidth="1" />
       </svg>
-      <div className="absolute inset-0 flex flex-col items-center justify-center pb-9 text-center text-ink">
-        <p className="font-display text-base font-semibold tracking-[0.18em] uppercase">Kampanj</p>
-        <p className="mt-1 text-3xl font-extrabold leading-none text-brand">
-          {campaign.hourlyPrice} kr<span className="mt-0.5 block text-[0.6rem] font-semibold uppercase tracking-wider text-ink">/timme</span>
+      <div className="absolute inset-0 flex flex-col items-center justify-center text-center text-ink">
+        <p className="text-[11px] font-bold uppercase text-brand">Kampanj</p>
+        <p className="mt-1 font-display text-[56px] font-semibold leading-none text-brand">
+          {campaign.hourlyPrice}
         </p>
-        {campaign.includesDeepCleaning && <p className="mt-1.5 text-[0.65rem] font-semibold uppercase tracking-wide">inkl. storstädning</p>}
+        <p className="mt-1 text-sm font-medium">kr/timme</p>
+        {campaign.includesDeepCleaning && <p className="mt-3 border-t border-brand/25 pt-2 text-xs font-medium">inkl. storstädning</p>}
       </div>
     </div>
   );
@@ -127,7 +129,7 @@ function Index() {
       {/* Hero */}
       <section className="mx-auto grid max-w-7xl items-center gap-12 px-6 py-16 lg:grid-cols-2 lg:py-24">
         <div>
-          <div className="-mt-8 mb-4 flex justify-center sm:justify-start"><CampaignStar /></div>
+          <div className="-mt-8 mb-6 flex justify-center sm:justify-start"><CampaignStar /></div>
           <p className="text-xs font-semibold uppercase tracking-[0.3em] text-brand">Om oss</p>
           <h1 className="mt-4 text-4xl font-semibold leading-[1.05] text-ink md:text-6xl">
             Din specialist på prisvärd städservice i Stockholm
