@@ -9,5 +9,5 @@
 - [x] Estrella de campaña con el texto a la derecha y un poco más grande
 - [x] Centrar la figura del conejo dentro de los círculos (logo y banda de marca)
 - [x] Confirmar si se puede publicar (respuesta a la usuaria: sí)
-- [ ] Publicar la web y comprobar que la dirección responde
+- [x] Publicar la web y comprobar que la dirección responde
 - [ ] Conectar el dominio stadbiancasab.se (lo decide la usuaria)
