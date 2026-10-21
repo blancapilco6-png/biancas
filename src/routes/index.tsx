@@ -2,6 +2,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import { useState, type FormEvent } from "react";
 import { Phone, Mail, Sparkles, CalendarClock, Home, Truck, SquareStack, Trees, ShieldCheck, HeartHandshake, Star, Check } from "lucide-react";
 import kanin from "@/assets/kanin.png";
+import kaninCentered from "@/assets/kanin-centered.png";
 import hero from "@/assets/hero.jpg";
 import fotoHem from "@/assets/foto-hem.jpg";
 import fotoFlytt from "@/assets/foto-flytt.jpg";
@@ -50,7 +51,7 @@ function Logo() {
   return (
     <a href="#top" className="flex items-center gap-3">
       <span className="grid h-14 w-14 place-items-center overflow-hidden rounded-full bg-cream ring-2 ring-brand/20">
-        <img src={kanin} alt="Städ Biancas kanin" width={385} height={500} className="mt-3 h-16 w-auto" />
+        <img src={kaninCentered} alt="Städ Biancas kanin" width={600} height={600} className="h-full w-full object-contain" />
       </span>
       <span className="leading-tight">
         <span className="block font-display text-xl font-semibold text-ink">Städ Biancas</span>
@@ -180,7 +181,7 @@ function Index() {
         <div className="overflow-hidden rounded-[2.5rem] bg-cream">
           <div className="grid items-center gap-10 p-8 md:grid-cols-[auto_1fr] md:gap-16 md:p-14">
             <div className="mx-auto grid h-64 w-64 place-items-center rounded-full bg-background ring-8 ring-brand/10 md:h-80 md:w-80">
-              <img src={kanin} alt="Städ Biancas kanin" width={385} height={500} className="h-56 w-auto md:h-72" />
+              <img src={kaninCentered} alt="Städ Biancas kanin" width={600} height={600} className="h-full w-full object-contain" />
             </div>
             <div className="text-center md:text-left">
               <p className="text-xs font-semibold uppercase tracking-[0.3em] text-brand">Vårt signum</p>
