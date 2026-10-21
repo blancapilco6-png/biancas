@@ -188,10 +188,9 @@ function Index() {
             loading="lazy"
             className="h-[260px] w-full object-cover object-[center_40%] md:h-[440px] md:object-[center_15%] lg:h-[520px]"
           />
-          <div className="absolute inset-0 hidden bg-ink/10 md:block" />
-          <div className="absolute inset-0 hidden bg-linear-to-t from-ink/95 via-ink/55 to-transparent md:block" />
+          <div className="absolute inset-x-0 bottom-0 hidden h-2/3 bg-linear-to-t from-ink/85 via-ink/30 to-transparent md:block" />
           <div className="mx-auto max-w-7xl px-6 pt-8 pb-10 md:absolute md:inset-x-0 md:bottom-0 md:pt-0 md:pb-14">
-            <p className="text-xs font-semibold uppercase tracking-[0.3em] text-primary-foreground/80">Teamet på väg</p>
+            <p className="text-xs font-bold uppercase tracking-[0.3em] text-primary-foreground">Teamet på väg</p>
             <h2 className="mt-3 max-w-2xl font-display text-2xl font-semibold text-balance text-primary-foreground md:text-5xl">
               Vi kommer till dig – i hela Stockholm
             </h2>
