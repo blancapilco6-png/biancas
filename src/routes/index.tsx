@@ -3,6 +3,10 @@ import { useState, type FormEvent } from "react";
 import { Phone, Mail, Sparkles, CalendarClock, Home, Truck, SquareStack, Trees, ShieldCheck, HeartHandshake, Star, Check } from "lucide-react";
 import kanin from "@/assets/kanin.png";
 import hero from "@/assets/hero.jpg";
+import fotoHem from "@/assets/foto-hem.jpg";
+import fotoFlytt from "@/assets/foto-flytt.jpg";
+import fotoFonster from "@/assets/foto-fonster.jpg";
+import fotoTradgard from "@/assets/foto-tradgard.jpg";
 
 const PHONE = "072-281 06 25";
 const PHONE_HREF = "tel:+46722810625";
@@ -29,6 +33,13 @@ const services = [
   { icon: Trees, title: "Trädgårdsservice", lead: "Gräsklippning, lövupptagning och annan skötsel året runt.", text: "Vi hjälper dig hålla din trädgård välskött och inbjudande." },
 ];
 
+const gallery = [
+  { img: fotoHem, title: "Hemstädning", text: "Regelbunden och noggrann städning som gör hemmet fräscht varje vecka.", alt: "Städare torkar ett soffbord i ett ljust vardagsrum" },
+  { img: fotoFlytt, title: "Flyttstädning", text: "Noggrann städning för en problemfri flytt.", alt: "Städare gör rent i ett tomt köksskåp bredvid flyttkartonger" },
+  { img: fotoFonster, title: "Fönsterputs", text: "Klart och skinande rena fönster som släpper in mer ljus i hemmet.", alt: "Fönsterputs med skrapa på ett stort ljust fönster" },
+  { img: fotoTradgard, title: "Trädgårdsservice", text: "Gräsklippning, lövupptagning och annan skötsel året runt.", alt: "Trädgårdsskötare rakes löv på en gräsmatta vid ett trähus" },
+];
+
 const priceFreq = [["Varje vecka", "219 kr"], ["Varannan vecka", "229 kr"], ["Var tredje vecka", "259 kr"], ["En gång i månaden", "279 kr"], ["Mer sällan", "299 kr"]];
 const priceRut = [["Regelbunden städning", "219 kr/tim"], ["Engångsstädning", "229 kr/tim"], ["Flyttstädning", "179 kr/tim"], ["Storstädning", "239 kr/tim"], ["Fönsterputs", "239 kr/tim"]];
 const priceCompany = [["Kontorsstädning", "379 kr/tim"], ["Trappstädning", "379 kr/tim"], ["Byggstädning", "379 kr/tim"]];
@@ -37,8 +48,8 @@ const sizes = [["1:a – 30 kvm", "1,5–2 h"], ["1:a – 40 kvm", "2–2,5 h"],
 function Logo() {
   return (
     <a href="#top" className="flex items-center gap-3">
-      <span className="grid h-12 w-12 place-items-center overflow-hidden rounded-full bg-cream ring-2 ring-brand/20">
-        <img src={kanin} alt="Städ Biancas kanin" width={385} height={500} className="mt-3 h-14 w-auto" />
+      <span className="grid h-14 w-14 place-items-center overflow-hidden rounded-full bg-cream ring-2 ring-brand/20">
+        <img src={kanin} alt="Städ Biancas kanin" width={385} height={500} className="mt-3 h-16 w-auto" />
       </span>
       <span className="leading-tight">
         <span className="block font-display text-xl font-semibold text-ink">Städ Biancas</span>
@@ -111,7 +122,7 @@ function Index() {
         <div className="relative">
           <img src={hero} alt="Nystädat ljust hem i Stockholm" width={1600} height={1008} className="aspect-[4/5] w-full rounded-[2rem] object-cover shadow-soft lg:aspect-[4/4.6]" />
           <div className="absolute -bottom-8 -left-4 flex items-center gap-4 rounded-3xl bg-card p-4 pr-6 shadow-soft md:-left-10">
-            <img src={kanin} alt="" width={385} height={500} className="h-24 w-auto" />
+            <img src={kanin} alt="" width={385} height={500} className="h-28 w-auto" />
             <div>
               <div className="flex text-brand">{[0,1,2,3,4].map(i => <Star key={i} className="h-4 w-4 fill-current" />)}</div>
               <p className="mt-1 font-display text-lg font-semibold text-ink">Städ att lita på</p>
@@ -133,6 +144,29 @@ function Index() {
         </div>
       </section>
 
+      {/* Brand */}
+      <section className="mx-auto max-w-7xl px-6 py-20">
+        <div className="overflow-hidden rounded-[2.5rem] bg-cream">
+          <div className="grid items-center gap-10 p-8 md:grid-cols-[auto_1fr] md:gap-16 md:p-14">
+            <div className="mx-auto grid h-64 w-64 place-items-center rounded-full bg-background ring-8 ring-brand/10 md:h-80 md:w-80">
+              <img src={kanin} alt="Städ Biancas kanin" width={385} height={500} className="h-56 w-auto md:h-72" />
+            </div>
+            <div className="text-center md:text-left">
+              <p className="text-xs font-semibold uppercase tracking-[0.3em] text-brand">Vårt signum</p>
+              <h2 className="mt-4 font-display text-4xl font-semibold text-ink md:text-5xl">Städ Biancas AB</h2>
+              <p className="mt-4 max-w-xl text-muted-foreground">
+                Vi älskar vår stad och arbetar med hjärta, kvalitet och ansvar för vår community – i hela Stockholm, även helger.
+              </p>
+              <div className="mt-6 flex flex-wrap justify-center gap-2 md:justify-start">
+                {["Kvalitet", "Trygghet", "Skinande rent"].map(t => (
+                  <span key={t} className="rounded-full bg-background px-4 py-1.5 text-sm font-semibold text-brand ring-1 ring-brand/15">{t}</span>
+                ))}
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* Services */}
       <section id="tjanster" className="mx-auto max-w-7xl px-6 py-24">
         <p className="text-xs font-semibold uppercase tracking-[0.3em] text-brand">Våra tjänster</p>
@@ -146,6 +180,23 @@ function Index() {
               <p className="mt-3 text-sm font-medium">{lead}</p>
               <p className="mt-2 text-sm text-muted-foreground">{text}</p>
             </div>
+          ))}
+        </div>
+      </section>
+
+      {/* Gallery */}
+      <section className="mx-auto max-w-7xl px-6 pb-24">
+        <p className="text-xs font-semibold uppercase tracking-[0.3em] text-brand">Från vårt arbete</p>
+        <h2 className="mt-4 max-w-2xl text-4xl font-semibold text-ink md:text-5xl">Så ser det ut när vi är klara</h2>
+        <div className="mt-12 grid gap-6 sm:grid-cols-2">
+          {gallery.map(({ img, title, text, alt }) => (
+            <figure key={title} className="group overflow-hidden rounded-3xl border border-border bg-card shadow-soft">
+              <img src={img} alt={alt} width={1024} height={768} loading="lazy" className="aspect-[4/3] w-full object-cover transition duration-500 group-hover:scale-[1.03]" />
+              <figcaption className="p-6">
+                <h3 className="text-xl font-semibold text-ink">{title}</h3>
+                <p className="mt-2 text-sm text-muted-foreground">{text}</p>
+              </figcaption>
+            </figure>
           ))}
         </div>
       </section>
