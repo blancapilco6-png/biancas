@@ -6,3 +6,4 @@
 - [x] Indicar precios para 2026 y 2027
 - [x] Añadir la estrella de promoción al principio, conservando la oferta adjunta
 - [x] Verificar los cambios
+- [x] Estrella de campaña con el texto a la derecha y un poco más grande

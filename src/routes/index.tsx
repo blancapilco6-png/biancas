@@ -60,37 +60,30 @@ function Logo() {
   );
 }
 
-function CampaignStar() {
+function CampaignStarSide() {
   return (
-    <div className="relative h-72 w-72 shrink-0 drop-shadow-soft" aria-label={`Kampanj: ${campaign.hourlyPrice} kr/timme inkl. storstädning`}>
-      <svg viewBox="0 0 280 280" className="absolute inset-0 h-full w-full" aria-hidden="true">
-        <path
-          d="M140 12 L182 84 L264 102 L208 164 L216 247 L140 214 L64 247 L72 164 L16 102 L98 84 Z"
-          fill="var(--brand)"
-          stroke="var(--brand)"
-          strokeWidth="10"
-          strokeLinejoin="round"
-          transform="rotate(10 140 140)"
-          opacity="0.18"
-        />
-        <path
-          d="M140 12 L182 84 L264 102 L208 164 L216 247 L140 214 L64 247 L72 164 L16 102 L98 84 Z"
-          fill="var(--card)"
-          stroke="var(--brand)"
-          strokeWidth="7"
-          strokeLinejoin="round"
-        />
-      </svg>
-      <div className="absolute inset-0 flex flex-col items-center justify-center px-10 text-center">
-        <p className="text-[11px] font-bold uppercase tracking-[0.2em] text-brand">Kampanj</p>
-        <p className="mt-1 font-display text-[54px] font-semibold leading-none text-foreground">{campaign.hourlyPrice}</p>
-        <p className="mt-1 text-sm font-semibold text-foreground">kr/timme</p>
-        {campaign.includesDeepCleaning && (
-          <>
-            <span className="mt-2 h-px w-16 bg-brand/30" />
-            <p className="mt-2 text-[11px] font-medium leading-tight text-muted-foreground">inkl. storstädning</p>
-          </>
-        )}
+    <div
+      className="flex items-center gap-5"
+      aria-label={`Kampanj: ${campaign.hourlyPrice} kr/timme inkl. storstädning`}
+    >
+      <div className="relative h-36 w-36 shrink-0 drop-shadow-soft sm:h-44 sm:w-44" aria-hidden="true">
+        <svg viewBox="0 0 280 280" className="absolute inset-0 h-full w-full">
+          <path
+            d="M140 12 L182 84 L264 102 L208 164 L216 247 L140 214 L64 247 L72 164 L16 102 L98 84 Z"
+            fill="var(--card)"
+            stroke="var(--brand)"
+            strokeWidth="7"
+            strokeLinejoin="round"
+          />
+        </svg>
+        <p className="absolute inset-0 flex items-center justify-center pt-1 font-display text-4xl font-semibold text-brand sm:text-5xl">
+          {campaign.hourlyPrice}
+        </p>
+      </div>
+      <div>
+        <p className="text-[11px] font-bold uppercase tracking-[0.2em] text-brand">Kampanjpris</p>
+        <p className="mt-1 font-display text-2xl font-semibold leading-none text-ink">kr/timme</p>
+        <p className="mt-2 text-sm text-muted-foreground">inkl. storstädning · priser {pricingYears.join(" & ")}</p>
       </div>
     </div>
   );
@@ -140,7 +133,7 @@ function Index() {
       {/* Hero */}
       <section className="mx-auto grid max-w-7xl items-center gap-12 px-6 py-16 lg:grid-cols-2 lg:py-24">
         <div>
-          <div className="-mt-8 mb-6 flex justify-center sm:justify-start"><CampaignStar /></div>
+          <div className="-mt-8 mb-6 flex justify-center sm:justify-start"><CampaignStarSide /></div>
           <p className="text-xs font-semibold uppercase tracking-[0.3em] text-brand">Om oss</p>
           <h1 className="mt-4 text-4xl font-semibold leading-[1.05] text-ink md:text-6xl">
             Din specialist på prisvärd städservice i Stockholm
