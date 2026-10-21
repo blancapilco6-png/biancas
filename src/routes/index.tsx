@@ -75,20 +75,20 @@ function CampaignStar() {
         />
         <path
           d="M140 12 L182 84 L264 102 L208 164 L216 247 L140 214 L64 247 L72 164 L16 102 L98 84 Z"
-          fill="var(--brand)"
-          stroke="var(--brand-deep)"
-          strokeWidth="3"
+          fill="var(--card)"
+          stroke="var(--brand)"
+          strokeWidth="7"
           strokeLinejoin="round"
         />
       </svg>
-      <div className="absolute inset-0 flex flex-col items-center justify-center px-10 text-center text-primary-foreground">
-        <p className="text-[11px] font-bold uppercase tracking-[0.2em] text-primary-foreground/90">Kampanj</p>
-        <p className="mt-1 font-display text-[54px] font-semibold leading-none">{campaign.hourlyPrice}</p>
-        <p className="mt-1 text-sm font-semibold">kr/timme</p>
+      <div className="absolute inset-0 flex flex-col items-center justify-center px-10 text-center">
+        <p className="text-[11px] font-bold uppercase tracking-[0.2em] text-brand">Kampanj</p>
+        <p className="mt-1 font-display text-[54px] font-semibold leading-none text-foreground">{campaign.hourlyPrice}</p>
+        <p className="mt-1 text-sm font-semibold text-foreground">kr/timme</p>
         {campaign.includesDeepCleaning && (
           <>
-            <span className="mt-2 h-px w-16 bg-primary-foreground/40" />
-            <p className="mt-2 text-[11px] font-medium leading-tight">inkl. storstädning</p>
+            <span className="mt-2 h-px w-16 bg-brand/30" />
+            <p className="mt-2 text-[11px] font-medium leading-tight text-muted-foreground">inkl. storstädning</p>
           </>
         )}
       </div>
