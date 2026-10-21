@@ -76,7 +76,7 @@ function CampaignStarSide() {
             strokeLinejoin="round"
           />
         </svg>
-        <p className="absolute inset-0 flex items-center justify-center pt-1 font-display text-4xl font-semibold text-brand sm:text-5xl">
+        <p className="absolute inset-0 flex items-center justify-center pt-1 font-display text-4xl font-semibold text-brand sm:text-[40px]">
           {campaign.hourlyPrice}
         </p>
       </div>
