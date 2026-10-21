@@ -3,6 +3,10 @@ import { useState, type FormEvent } from "react";
 import { Phone, Mail, Sparkles, CalendarClock, Home, Truck, SquareStack, Trees, ShieldCheck, HeartHandshake, Star, Check } from "lucide-react";
 import kanin from "@/assets/kanin.png";
 import hero from "@/assets/hero.jpg";
+import fotoHem from "@/assets/foto-hem.jpg";
+import fotoFlytt from "@/assets/foto-flytt.jpg";
+import fotoFonster from "@/assets/foto-fonster.jpg";
+import fotoTradgard from "@/assets/foto-tradgard.jpg";
 
 const PHONE = "072-281 06 25";
 const PHONE_HREF = "tel:+46722810625";
@@ -27,6 +31,13 @@ const services = [
   { icon: Truck, title: "Flyttstädning", lead: "Smidig och effektiv flyttstädning som möter höga krav för ditt nya eller gamla hem.", text: "Vi garanterar en noggrann städning för en problemfri flytt." },
   { icon: SquareStack, title: "Fönsterputs", lead: "Klart och skinande rena fönster som släpper in mer ljus i hemmet.", text: "Vi använder professionella metoder för bästa resultat." },
   { icon: Trees, title: "Trädgårdsservice", lead: "Gräsklippning, lövupptagning och annan skötsel året runt.", text: "Vi hjälper dig hålla din trädgård välskött och inbjudande." },
+];
+
+const gallery = [
+  { img: fotoHem, title: "Hemstädning", text: "Regelbunden och noggrann städning som gör hemmet fräscht varje vecka.", alt: "Städare torkar ett soffbord i ett ljust vardagsrum" },
+  { img: fotoFlytt, title: "Flyttstädning", text: "Noggrann städning för en problemfri flytt.", alt: "Städare gör rent i ett tomt köksskåp bredvid flyttkartonger" },
+  { img: fotoFonster, title: "Fönsterputs", text: "Klart och skinande rena fönster som släpper in mer ljus i hemmet.", alt: "Fönsterputs med skrapa på ett stort ljust fönster" },
+  { img: fotoTradgard, title: "Trädgårdsservice", text: "Gräsklippning, lövupptagning och annan skötsel året runt.", alt: "Trädgårdsskötare rakes löv på en gräsmatta vid ett trähus" },
 ];
 
 const priceFreq = [["Varje vecka", "219 kr"], ["Varannan vecka", "229 kr"], ["Var tredje vecka", "259 kr"], ["En gång i månaden", "279 kr"], ["Mer sällan", "299 kr"]];
@@ -169,6 +180,23 @@ function Index() {
               <p className="mt-3 text-sm font-medium">{lead}</p>
               <p className="mt-2 text-sm text-muted-foreground">{text}</p>
             </div>
+          ))}
+        </div>
+      </section>
+
+      {/* Gallery */}
+      <section className="mx-auto max-w-7xl px-6 pb-24">
+        <p className="text-xs font-semibold uppercase tracking-[0.3em] text-brand">Från vårt arbete</p>
+        <h2 className="mt-4 max-w-2xl text-4xl font-semibold text-ink md:text-5xl">Så ser det ut när vi är klara</h2>
+        <div className="mt-12 grid gap-6 sm:grid-cols-2">
+          {gallery.map(({ img, title, text, alt }) => (
+            <figure key={title} className="group overflow-hidden rounded-3xl border border-border bg-card shadow-soft">
+              <img src={img} alt={alt} width={1024} height={768} loading="lazy" className="aspect-[4/3] w-full object-cover transition duration-500 group-hover:scale-[1.03]" />
+              <figcaption className="p-6">
+                <h3 className="text-xl font-semibold text-ink">{title}</h3>
+                <p className="mt-2 text-sm text-muted-foreground">{text}</p>
+              </figcaption>
+            </figure>
           ))}
         </div>
       </section>
