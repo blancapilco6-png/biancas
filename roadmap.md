@@ -10,5 +10,6 @@
 - [x] Centrar la figura del conejo dentro de los círculos (logo y banda de marca)
 - [x] Confirmar si se puede publicar (respuesta a la usuaria: sí)
 - [x] Publicar la web y comprobar que la dirección responde
+- [x] Añadir la foto del equipo a ancho completo entre las secciones
 - [ ] Revisión profunda de seguridad en curso (avisar al terminar)
 - [ ] Conectar stadbiancasab.se (DNS en Loopia; la usuaria debe añadir los registros que muestre Lovable)
