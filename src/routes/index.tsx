@@ -60,49 +60,13 @@ function Logo() {
   );
 }
 
-function CampaignStar() {
-  return (
-    <div className="relative h-72 w-72 shrink-0 drop-shadow-soft" aria-label={`Kampanj: ${campaign.hourlyPrice} kr/timme inkl. storstädning`}>
-      <svg viewBox="0 0 280 280" className="absolute inset-0 h-full w-full" aria-hidden="true">
-        <path
-          d="M140 12 L182 84 L264 102 L208 164 L216 247 L140 214 L64 247 L72 164 L16 102 L98 84 Z"
-          fill="var(--brand)"
-          stroke="var(--brand)"
-          strokeWidth="10"
-          strokeLinejoin="round"
-          transform="rotate(10 140 140)"
-          opacity="0.18"
-        />
-        <path
-          d="M140 12 L182 84 L264 102 L208 164 L216 247 L140 214 L64 247 L72 164 L16 102 L98 84 Z"
-          fill="var(--card)"
-          stroke="var(--brand)"
-          strokeWidth="7"
-          strokeLinejoin="round"
-        />
-      </svg>
-      <div className="absolute inset-0 flex flex-col items-center justify-center px-10 text-center">
-        <p className="text-[11px] font-bold uppercase tracking-[0.2em] text-brand">Kampanj</p>
-        <p className="mt-1 font-display text-[54px] font-semibold leading-none text-foreground">{campaign.hourlyPrice}</p>
-        <p className="mt-1 text-sm font-semibold text-foreground">kr/timme</p>
-        {campaign.includesDeepCleaning && (
-          <>
-            <span className="mt-2 h-px w-16 bg-brand/30" />
-            <p className="mt-2 text-[11px] font-medium leading-tight text-muted-foreground">inkl. storstädning</p>
-          </>
-        )}
-      </div>
-    </div>
-  );
-}
-
 function CampaignStarSide() {
   return (
     <div
       className="flex items-center gap-5"
       aria-label={`Kampanj: ${campaign.hourlyPrice} kr/timme inkl. storstädning`}
     >
-      <div className="relative h-32 w-32 shrink-0 drop-shadow-soft" aria-hidden="true">
+      <div className="relative h-36 w-36 shrink-0 drop-shadow-soft sm:h-44 sm:w-44" aria-hidden="true">
         <svg viewBox="0 0 280 280" className="absolute inset-0 h-full w-full">
           <path
             d="M140 12 L182 84 L264 102 L208 164 L216 247 L140 214 L64 247 L72 164 L16 102 L98 84 Z"
@@ -112,7 +76,7 @@ function CampaignStarSide() {
             strokeLinejoin="round"
           />
         </svg>
-        <p className="absolute inset-0 flex items-center justify-center pt-1 font-display text-3xl font-semibold text-brand">
+        <p className="absolute inset-0 flex items-center justify-center pt-1 font-display text-4xl font-semibold text-brand sm:text-5xl">
           {campaign.hourlyPrice}
         </p>
       </div>
