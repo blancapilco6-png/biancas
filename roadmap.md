@@ -8,4 +8,4 @@
 - [x] Verificar los cambios
 - [x] Estrella de campaña con el texto a la derecha y un poco más grande
 - [x] Centrar la figura del conejo dentro de los círculos (logo y banda de marca)
-- [ ] Confirmar si se puede publicar (respuesta a la usuaria: sí/no)
+- [x] Confirmar si se puede publicar (respuesta a la usuaria: sí)
