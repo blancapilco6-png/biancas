@@ -72,7 +72,7 @@ function CampaignStarSide() {
             d="M140 12 L182 84 L264 102 L208 164 L216 247 L140 214 L64 247 L72 164 L16 102 L98 84 Z"
             fill="var(--card)"
             stroke="var(--brand)"
-            strokeWidth="7"
+            strokeWidth="11"
             strokeLinejoin="round"
           />
         </svg>
