@@ -84,7 +84,7 @@ function CampaignStarSide() {
       <div>
         <p className="text-xs font-bold uppercase tracking-[0.2em] text-brand sm:text-sm">Kampanjpris</p>
         <p className="mt-1 font-display text-3xl font-semibold leading-none text-ink sm:text-4xl">kr/timme</p>
-        <p className="mt-2 text-base text-muted-foreground sm:text-lg">inkl. storstädning · priser {pricingYears.join(" & ")}</p>
+        <p className="mt-2 text-base text-muted-foreground sm:text-lg">inkl. storstädning</p>
       </div>
     </div>
   );
