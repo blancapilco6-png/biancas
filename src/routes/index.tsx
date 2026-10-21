@@ -63,7 +63,7 @@ function Logo() {
 function CampaignStarSide() {
   return (
     <div
-      className="flex items-center gap-5"
+      className="flex items-center gap-5 sm:gap-7"
       aria-label={`Kampanj: ${campaign.hourlyPrice} kr/timme inkl. storstädning`}
     >
       <div className="relative h-36 w-36 shrink-0 drop-shadow-soft sm:h-44 sm:w-44" aria-hidden="true">
@@ -81,9 +81,9 @@ function CampaignStarSide() {
         </p>
       </div>
       <div>
-        <p className="text-[11px] font-bold uppercase tracking-[0.2em] text-brand">Kampanjpris</p>
-        <p className="mt-1 font-display text-2xl font-semibold leading-none text-ink">kr/timme</p>
-        <p className="mt-2 text-sm text-muted-foreground">inkl. storstädning · priser {pricingYears.join(" & ")}</p>
+        <p className="text-xs font-bold uppercase tracking-[0.2em] text-brand sm:text-sm">Kampanjpris</p>
+        <p className="mt-1 font-display text-3xl font-semibold leading-none text-ink sm:text-4xl">kr/timme</p>
+        <p className="mt-2 text-base text-muted-foreground sm:text-lg">inkl. storstädning · priser {pricingYears.join(" & ")}</p>
       </div>
     </div>
   );
