@@ -8,6 +8,7 @@ import fotoHem from "@/assets/foto-hem.jpg";
 import fotoFlytt from "@/assets/foto-flytt.jpg";
 import fotoFonster from "@/assets/foto-fonster.jpg";
 import fotoTradgard from "@/assets/foto-tradgard.jpg";
+import teamAsset from "@/assets/team.jpeg.asset.json";
 import { campaign, pricingYears } from "@/lib/pricing";
 
 const PHONE = "072-281 06 25";
@@ -173,6 +174,31 @@ function Index() {
               <p className="mt-2 text-sm text-muted-foreground">{d}</p>
             </div>
           ))}
+        </div>
+      </section>
+
+      {/* Teamet på väg */}
+      <section className="bg-ink">
+        <div className="relative isolate overflow-hidden">
+          <img
+            src={teamAsset.url}
+            alt="Städ Biancas team med hinkar, maskiner och städmaterial på väg in till en kund i Stockholm"
+            width={1536}
+            height={1024}
+            loading="lazy"
+            className="h-[260px] w-full object-cover object-[center_40%] md:h-[440px] md:object-[center_15%] lg:h-[520px]"
+          />
+          <div className="absolute inset-0 hidden bg-ink/10 md:block" />
+          <div className="absolute inset-0 hidden bg-linear-to-t from-ink/95 via-ink/55 to-transparent md:block" />
+          <div className="mx-auto max-w-7xl px-6 pt-8 pb-10 md:absolute md:inset-x-0 md:bottom-0 md:pt-0 md:pb-14">
+            <p className="text-xs font-semibold uppercase tracking-[0.3em] text-primary-foreground/80">Teamet på väg</p>
+            <h2 className="mt-3 max-w-2xl font-display text-2xl font-semibold text-balance text-primary-foreground md:text-5xl">
+              Vi kommer till dig – i hela Stockholm
+            </h2>
+            <p className="mt-3 max-w-xl text-sm text-pretty text-primary-foreground/80 md:max-w-2xl md:text-base">
+              Erfarna medarbetare med rätt utrustning och noggranna metoder, även på helger.
+            </p>
+          </div>
         </div>
       </section>
 
