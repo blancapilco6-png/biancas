@@ -93,6 +93,7 @@
   --cream: oklch(0.96 0.025 78);
   --ink: oklch(0.2 0.02 30);
   --shadow-soft: 0 20px 50px -25px oklch(0.38 0.14 25 / 0.35);
+  --drop-shadow-soft: 0 16px 28px oklch(0.38 0.14 25 / 0.3);
 }
 
 .dark {

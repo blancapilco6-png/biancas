@@ -62,24 +62,35 @@ function Logo() {
 
 function CampaignStar() {
   return (
-    <div className="relative h-64 w-64 shrink-0" aria-label={`Kampanj: ${campaign.hourlyPrice} kr/timme inkl. storstädning`}>
-      <svg viewBox="0 0 280 280" className="absolute inset-0 h-full w-full text-brand" aria-hidden="true">
+    <div className="relative h-72 w-72 shrink-0 drop-shadow-soft" aria-label={`Kampanj: ${campaign.hourlyPrice} kr/timme inkl. storstädning`}>
+      <svg viewBox="0 0 280 280" className="absolute inset-0 h-full w-full" aria-hidden="true">
         <path
-          d="M140 12 L167 39 L204 29 L214 66 L251 76 L241 113 L268 140 L241 167 L251 204 L214 214 L204 251 L167 241 L140 268 L113 241 L76 251 L66 214 L29 204 L39 167 L12 140 L39 113 L29 76 L66 66 L76 29 L113 39 Z"
-          fill="var(--card)"
-          stroke="currentColor"
-          strokeWidth="2"
+          d="M140 12 L182 84 L264 102 L208 164 L216 247 L140 214 L64 247 L72 164 L16 102 L98 84 Z"
+          fill="var(--brand)"
+          stroke="var(--brand)"
+          strokeWidth="10"
+          strokeLinejoin="round"
+          transform="rotate(10 140 140)"
+          opacity="0.18"
+        />
+        <path
+          d="M140 12 L182 84 L264 102 L208 164 L216 247 L140 214 L64 247 L72 164 L16 102 L98 84 Z"
+          fill="var(--brand)"
+          stroke="var(--brand-deep)"
+          strokeWidth="3"
           strokeLinejoin="round"
         />
-        <circle cx="140" cy="140" r="96" fill="none" stroke="currentColor" strokeOpacity="0.22" strokeWidth="1" />
       </svg>
-      <div className="absolute inset-0 flex flex-col items-center justify-center text-center text-ink">
-        <p className="text-[11px] font-bold uppercase text-brand">Kampanj</p>
-        <p className="mt-1 font-display text-[56px] font-semibold leading-none text-brand">
-          {campaign.hourlyPrice}
-        </p>
-        <p className="mt-1 text-sm font-medium">kr/timme</p>
-        {campaign.includesDeepCleaning && <p className="mt-3 border-t border-brand/25 pt-2 text-xs font-medium">inkl. storstädning</p>}
+      <div className="absolute inset-0 flex flex-col items-center justify-center px-10 text-center text-primary-foreground">
+        <p className="text-[11px] font-bold uppercase tracking-[0.2em] text-primary-foreground/90">Kampanj</p>
+        <p className="mt-1 font-display text-[54px] font-semibold leading-none">{campaign.hourlyPrice}</p>
+        <p className="mt-1 text-sm font-semibold">kr/timme</p>
+        {campaign.includesDeepCleaning && (
+          <>
+            <span className="mt-2 h-px w-16 bg-primary-foreground/40" />
+            <p className="mt-2 text-[11px] font-medium leading-tight">inkl. storstädning</p>
+          </>
+        )}
       </div>
     </div>
   );
