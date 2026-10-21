@@ -62,14 +62,22 @@ function Logo() {
 
 function CampaignStar() {
   return (
-    <div className="relative grid h-56 w-56 shrink-0 place-items-center" aria-label={`Kampanj: ${campaign.hourlyPrice} kr/timme inkl. storstädning`}>
-      <svg viewBox="0 0 240 240" className="absolute inset-0 h-full w-full text-brand" aria-hidden="true">
-        <path d="M120 10 Q125 10 128 20 L151 77 L214 83 Q231 85 218 98 L171 139 L184 204 Q187 220 172 212 L120 179 L65 212 Q50 221 54 204 L68 140 L20 98 Q7 85 24 83 L88 77 L111 20 Q114 10 120 10 Z" fill="var(--card)" stroke="currentColor" strokeWidth="6" strokeLinejoin="round" />
+    <div className="relative h-64 w-64 shrink-0 sm:h-72 sm:w-72" aria-label={`Kampanj: ${campaign.hourlyPrice} kr/timme inkl. storstädning`}>
+      <svg viewBox="0 0 250 250" className="absolute inset-0 h-full w-full text-brand drop-shadow-[0_10px_18px_rgba(0,0,0,0.12)]" aria-hidden="true">
+        <path
+          d="M125 10 L166 68 L234 90 L192 147 L193 218 L125 195 L57 218 L58 147 L16 90 L84 68 Z"
+          fill="var(--card)"
+          stroke="currentColor"
+          strokeWidth="5"
+          strokeLinejoin="round"
+        />
       </svg>
-      <div className="relative mt-4 text-center text-ink">
-        <p className="font-display text-xl font-semibold">Kampanj</p>
-        <p className="mt-2 text-2xl font-extrabold text-brand">{campaign.hourlyPrice} kr<span className="block text-xs font-semibold text-ink">/timme</span></p>
-        {campaign.includesDeepCleaning && <p className="mt-1 text-xs font-semibold">inkl. storstädning</p>}
+      <div className="absolute inset-0 flex flex-col items-center justify-center pb-9 text-center text-ink">
+        <p className="font-display text-base font-semibold tracking-[0.18em] uppercase">Kampanj</p>
+        <p className="mt-1 text-3xl font-extrabold leading-none text-brand">
+          {campaign.hourlyPrice} kr<span className="mt-0.5 block text-[0.6rem] font-semibold uppercase tracking-wider text-ink">/timme</span>
+        </p>
+        {campaign.includesDeepCleaning && <p className="mt-1.5 text-[0.65rem] font-semibold uppercase tracking-wide">inkl. storstädning</p>}
       </div>
     </div>
   );
