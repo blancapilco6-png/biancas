@@ -32,11 +32,6 @@ export const Route = createFileRoute("/")({
   }),
   component: Index,
 });
-const __unused = [
-    ],
-  }),
-  component: Index,
-});
 
 const services = [
   { icon: Home, title: "Hemstädning", lead: "Regelbunden och noggrann städning av ditt hem med fokus på kvalitet och flexibilitet.", text: "Våra medarbetare ser till att du alltid har ett rent och fräscht hem." },
