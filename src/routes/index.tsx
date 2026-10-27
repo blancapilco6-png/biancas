@@ -24,7 +24,11 @@ export const Route = createFileRoute("/")({
       { property: "og:description", content: "Professionell och prisvärd städ- och trädgårdsservice i Stockholm. Ring 072-281 06 25." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
+      { property: "og:url", content: "https://stadbiancasab.se/" },
+      { property: "og:image", content: `https://stadbiancasab.se${teamAsset.url}` },
+      { name: "twitter:image", content: `https://stadbiancasab.se${teamAsset.url}` },
     ],
+    links: [{ rel: "canonical", href: "https://stadbiancasab.se/" }],
   }),
   component: Index,
 });
